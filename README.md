@@ -1,7 +1,7 @@
 [![.NET](https://github.com/Blockistry/miningcore/actions/workflows/dotnet.yml/badge.svg)](https://github.com/Blockistry/miningcoreV4/actions/workflows/dotnet.yml)
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE)
 
-<img src="https://github.com/lurchinms/miningcoreV4/blob/main/logo.png" width="150">
+<img src="https://github.com/lurchinms/miningcoreV4/blob/main/logo.webp" width="150">
 
 # miningcoreV4 Community Edition (MCCE)
 
