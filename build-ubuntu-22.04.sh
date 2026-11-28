@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# dotnet 8 or higher is included in Ubuntu 22.04 and up
+# dotnet 9 or higher is included in Ubuntu 22.04 and up
 
 # install dev-dependencies
 sudo apt-get update; \

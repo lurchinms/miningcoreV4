@@ -5,7 +5,7 @@
 
 # miningcoreV4 Community Edition (MCCE)
 
-miningcoreV4 Community Edition (MCCE) is a modernized, actively maintained continuation of miningcoreV4. It features full support for **.NET 8** and **Ubuntu 24.04**, offering better performance and stability compared to the original [Oliverw miningcoreV4](https://github.com/oliverw/miningcoreV4) repository (which has been outdated, discontinued, and archived since 2022).
+miningcoreV4 Community Edition (MCCE) is a modernized, actively maintained continuation of miningcoreV4. It features full support for **.net 9** and **Ubuntu 24.04**, offering better performance and stability compared to the original [Oliverw miningcoreV4](https://github.com/oliverw/miningcoreV4) repository (which has been outdated, discontinued, and archived since 2022).
 
 ### Features
 
@@ -65,7 +65,7 @@ or
 
 ## Building on Windows
 
-Download and install the [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
+Download and install the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0)
 
 ```dosbatch
 git clone https://github.com/lurchinms/miningcoreV4

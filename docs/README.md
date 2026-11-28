@@ -1,13 +1,13 @@
 # Miningcore Community Edition (MCCE)
 
-MCCE is a modernized, actively maintained fork of [Miningcore](https://github.com/oliverw/miningcore) — the best open-source cryptocurrency mining pool server. The original project was **discontinued and archived in 2022**. This fork picks up where it left off: .NET 8, Ubuntu 24.04, performance improvements, and ongoing maintenance.
+MCCE is a modernized, actively maintained fork of [Miningcore](https://github.com/oliverw/miningcore) — the best open-source cryptocurrency mining pool server. The original project was **discontinued and archived in 2022**. This fork picks up where it left off: .net 9, Ubuntu 24.04, performance improvements, and ongoing maintenance.
 
 ## What's Different From Original
 
 | | Original Miningcore | MCCE |
 |---|---|---|
 | **Status** | Archived (2022) | Active |
-| **.NET Version** | .NET 6 | .NET 8 |
+| **.NET Version** | .NET 6 | .net 9 |
 | **Target OS** | Ubuntu 22.04 | Ubuntu 24.04 / Windows |
 | **API Stack** | MVC Controllers | Minimal APIs (4× faster) |
 | **Stratum Parsing** | Newtonsoft.Json | Utf8JsonReader (5.4× faster) |
