@@ -2,12 +2,12 @@
 
 **Date**: June 2026  
 **Area**: Blockchain / Job Management  
-**Author**: Soosho  
+**Author**: lurchinms  
 **Status**: 🔒 **Private feature — available for licensing**  
-**Private repo**: [soosho/miningcore-merged](https://github.com/soosho/miningcore-merged) (private)  
-**Contact**: soosho @ GitHub
+**Private repo**: [lurchinms/miningcore-merged](https://github.com/lurchinms/miningcore-merged) (private)  
+**Contact**: lurchinms @ GitHub
 
-> ⚠️ **This code is NOT included in the public `soosho/miningcore` repository.**
+> ⚠️ **This code is NOT included in the public `lurchinms/miningcore` repository.**
 > The merged mining feature is maintained in a private repository and is available
 > for licensing. Contact the author for access, pricing, or integration support.
 > 

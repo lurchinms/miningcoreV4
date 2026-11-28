@@ -52,7 +52,7 @@ public static class ApiEndpoints
         api.MapGet("/meta", () => Results.Json(new
         {
             generator = "Miningcore Community Edition",
-            repo = "soosho/miningcore"
+            repo = "lurchinms/miningcore"
         }));
 
         MapClusterApi(api);
