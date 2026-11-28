@@ -1,4 +1,4 @@
-[![.NET](https://github.com/Blockistry/miningcoreV4/actions/workflows/dotnet.yml/badge.svg)](https://github.com/Blockistry/miningcoreV4/actions/workflows/dotnet.yml)
+[![.NET](https://github.com/Blockistry/miningcore/actions/workflows/dotnet.yml/badge.svg)](https://github.com/Blockistry/miningcoreV4/actions/workflows/dotnet.yml)
 [![license](https://img.shields.io/github/license/mashape/apistatus.svg)](LICENSE)
 
 > 🚀 **[miningcoreV4 Premium UI](https://github.com/soosho/miningcoreV4.ui)** — A modern, feature-rich web dashboard for miningcoreV4. Track hashrates, manage miners, view blocks, payments, and pool performance in real-time. [Get it here →](https://github.com/soosho/miningcoreV4.ui)
