@@ -1,7 +1,7 @@
 {
   "_comment": "Merged Mining Litecoin + Dogecoin (AuxPoW) example config",
-  "_info": "This feature is private. See docs/features/merged-mining.md | https://github.com/soosho/miningcore-merged",
-  "_pricing": "Contact soosho for licensing",
+  "_info": "This feature is private. See docs/features/merged-mining.md | https://github.com/lurchinms/miningcore-merged",
+  "_pricing": "Contact lurchinms for licensing",
   "logging": {
     "level": "info",
     "enableConsoleLog": true,
@@ -112,8 +112,8 @@
       ],
       "extra": {
         "_comment": "Merged mining configuration — embeds DOGE hash into LTC coinbase",
-        "_info": "🔒 Private feature — https://github.com/soosho/miningcore-merged",
-        "_pricing": "Contact soosho for licensing",
+        "_info": "🔒 Private feature — https://github.com/lurchinms/miningcore-merged",
+        "_pricing": "Contact lurchinms for licensing",
         "enabled": true,
         "auxDaemons": [
           {

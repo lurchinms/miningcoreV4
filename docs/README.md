@@ -30,7 +30,7 @@ MCCE is a modernized, actively maintained fork of [Miningcore](https://github.co
   - [Built-in Admin Panel](features/admin-panel.md)
   - [Config Hot-Reload](features/config-hot-reload.md)
   - [Connection Hardening](features/connection-hardening.md)
-  - [Merged Mining (AuxPoW)](https://github.com/soosho/miningcore-merged) — private, contact for licensing
+  - [Merged Mining (AuxPoW)](https://github.com/lurchinms/miningcore-merged) — private, contact for licensing
   - [Merged Mining (AuxPoW) — Documentation](features/merged-mining.md)
 - **Benchmarks:**
   - [Stratum Processing](benchmarks/stratum-comparison.md)
@@ -40,7 +40,7 @@ MCCE is a modernized, actively maintained fork of [Miningcore](https://github.co
 
 ```bash
 # Clone
-git clone https://github.com/soosho/miningcore.git
+git clone https://github.com/lurchinms/miningcore.git
 cd miningcore
 
 # Build (Linux)

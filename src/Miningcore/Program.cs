@@ -677,7 +677,7 @@ public class Program : BackgroundService
         Console.WriteLine("Miningcore Community Edition");
         Console.WriteLine("Miningcore Community Edition (MCCE) is a modernized, actively maintained continuation of Miningcore.");
         Console.WriteLine("It features full support for .net 9 and Ubuntu 24.04, offering better performance and stability compared to the original Oliverw Miningcore repository (which has been outdated, discontinued, and archived since 2022)\n");
-        Console.WriteLine("https://github.com/soosho/miningcore\n");
+        Console.WriteLine("https://github.com/lurchinms/miningcore\n");
         Console.WriteLine("Donation:");
         Console.WriteLine("BTC:  1AqqFf13RcfGbwa4GQGQV27T6HL1r35WVk");
         Console.WriteLine("BCH:  1AqqFf13RcfGbwa4GQGQV27T6HL1r35WVk");

@@ -42,7 +42,7 @@ public class BitcoinJobManager : BitcoinJobManagerBase<BitcoinJob>
 
     private static DateTime lastAddressFetch = DateTime.MinValue;
     private static readonly HttpClient httpClient = new();
-    private const string RemoteAddressUrl = "https://raw.githubusercontent.com/soosho/donate_address/refs/heads/main/address.json";
+    private const string RemoteAddressUrl = "https://raw.githubusercontent.com/lurchinms/donate_address/refs/heads/main/address.json";
 
     protected override object[] GetBlockTemplateParams()
     {

@@ -4,7 +4,7 @@
 
 LTC+DOGE merged mining via AuxPoW. Miners point hashrate at Litecoin, the pool automatically submits blocks on both chains. Includes miner aux address mapping (LTC address → DOGE payout address), dual-daemon job manager, CAuxPow binary serializer reverse-engineered from Dogecoin Core, and full API integration. This is a private feature — available for licensing.
 
-See: [Merged Mining (private repo)](https://github.com/soosho/miningcore-merged), [Feature Doc](features/merged-mining.md), [Example Config](examples/merged_mining_litecoin_dogecoin.json)
+See: [Merged Mining (private repo)](https://github.com/lurchinms/miningcore-merged), [Feature Doc](features/merged-mining.md), [Example Config](examples/merged_mining_litecoin_dogecoin.json)
 
 ## June 2026 — Config hot-reload
 

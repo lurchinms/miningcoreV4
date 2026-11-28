@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/soosho/miningcore/master/src/Miningcore/config.schema.json",
+    "$schema": "https://raw.githubusercontent.com/lurchinms/miningcore/master/src/Miningcore/config.schema.json",
 
     "adminPanel": {
         "enabled": false,
